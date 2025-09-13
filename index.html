@@ -1,0 +1,90 @@
+LAYOUT 1
+
+
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8" />
+
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+
+<title>Layout 1</title>
+
+<style>
+
+  body {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    height: 100vh;
+
+    background: #e25757;
+
+  }
+
+  .card {
+
+    width: 320px;
+
+    height: 300px;
+
+    border: 3px solid #d12929;
+
+    background: rgb(255, 255, 255);
+
+    padding: 10px;
+
+    display: grid;
+
+    grid-template-columns: 72px 1fr;
+
+    grid-template-rows: 38px 1fr 36px;
+
+    gap: 10px;
+
+  }
+
+  .box {
+
+    border: 2px solid #d12929;
+
+    background: #fafafa;
+
+  }
+
+  .side   { grid-row: 1 / span 3; grid-column: 1 / 2; }
+
+  .header { grid-column: 2 / 3; grid-row: 1 / 2; }
+
+  .main   { grid-column: 2 / 3; grid-row: 2 / 3; }
+
+  .footer { grid-column: 2 / 3; grid-row: 3 / 4; }
+
+</style>
+
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="box side"></div>
+
+    <div class="box header"></div>
+
+    <div class="box main"></div>
+
+    <div class="box footer"></div>
+
+  </div>
+
+</body>
+
+</html>
